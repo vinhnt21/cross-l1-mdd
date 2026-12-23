@@ -1,0 +1,11 @@
+.DS_Store
+.claude/
+.venv/
+__pycache__/
+*.pyc
+# corpora, recordings, caches and regenerated outputs
+/data/
+/workdir/
+/results/
+/demo/data/
+SHA256SUMS

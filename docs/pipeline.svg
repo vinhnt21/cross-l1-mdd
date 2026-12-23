@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2d3a" role="img" aria-label="Scoring pipeline with teacher feedback">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34495e"/></marker></defs>
+<rect width="960" height="300" rx="12" fill="#ffffff"/>
+<rect x="24" y="40" width="156" height="72" rx="8" fill="#eaf1f7" stroke="#34495e" stroke-width="1.5"/><text x="102" y="72" text-anchor="middle" font-weight="600">Read sentence</text><text x="102" y="93" text-anchor="middle" font-size="13" fill="#4a5b6b">audio + expected phones</text>
+<rect x="212" y="40" width="156" height="72" rx="8" fill="#ffffff" stroke="#34495e" stroke-width="1.5"/><text x="290" y="72" text-anchor="middle" font-weight="600">Phone recogniser</text><text x="290" y="93" text-anchor="middle" font-size="13" fill="#4a5b6b">zero-shot wav2vec 2.0</text>
+<rect x="400" y="40" width="156" height="72" rx="8" fill="#ffffff" stroke="#34495e" stroke-width="1.5"/><text x="478" y="72" text-anchor="middle" font-weight="600">Phone evidence</text><text x="478" y="93" text-anchor="middle" font-size="13" fill="#4a5b6b">GOP + free decoding</text>
+<rect x="588" y="40" width="156" height="72" rx="8" fill="#ffffff" stroke="#34495e" stroke-width="1.5"/><text x="666" y="72" text-anchor="middle" font-weight="600">Fusion</text><text x="666" y="93" text-anchor="middle" font-size="13" fill="#4a5b6b">logistic regression</text>
+<rect x="776" y="40" width="156" height="72" rx="8" fill="#ffffff" stroke="#34495e" stroke-width="1.5"/><text x="854" y="72" text-anchor="middle" font-weight="600">Flagged phones</text><text x="854" y="93" text-anchor="middle" font-size="13" fill="#4a5b6b">three per sentence</text>
+<line x1="180" y1="76" x2="212" y2="76" stroke="#34495e" stroke-width="1.8" marker-end="url(#a)" />
+<line x1="368" y1="76" x2="400" y2="76" stroke="#34495e" stroke-width="1.8" marker-end="url(#a)" />
+<line x1="556" y1="76" x2="588" y2="76" stroke="#34495e" stroke-width="1.8" marker-end="url(#a)" />
+<line x1="744" y1="76" x2="776" y2="76" stroke="#34495e" stroke-width="1.8" marker-end="url(#a)" />
+<rect x="588" y="188" width="156" height="72" rx="8" fill="#eaf1f7" stroke="#34495e" stroke-width="1.5"/><text x="666" y="220" text-anchor="middle" font-weight="600">Error rates</text><text x="666" y="241" text-anchor="middle" font-size="13" fill="#4a5b6b">one per phone</text>
+<rect x="776" y="188" width="156" height="72" rx="8" fill="#ffffff" stroke="#34495e" stroke-width="1.5"/><text x="854" y="220" text-anchor="middle" font-weight="600">Teacher</text><text x="854" y="241" text-anchor="middle" font-size="13" fill="#4a5b6b">hears and labels</text>
+<line x1="666" y1="188" x2="666" y2="112" stroke="#34495e" stroke-width="1.8" marker-end="url(#a)" />
+<line x1="854" y1="112" x2="854" y2="188" stroke="#34495e" stroke-width="1.8" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<line x1="776" y1="224" x2="744" y2="224" stroke="#34495e" stroke-width="1.8" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="24" y="216" font-size="13" fill="#4a5b6b">Solid: scoring. Dashed: teacher feedback updates the rates.</text><text x="24" y="236" font-size="13" fill="#4a5b6b">The recogniser is not re-trained.</text></svg>

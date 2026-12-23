@@ -1,0 +1,1 @@
+{"condition": "disjoint", "seed": 14, "best": 0.15325126262626262, "n_train": 555, "hours": 0.6192584548611111, "n_dev": 184, "epochs": 15, "lr": 3e-05, "torch": "2.16.0"}

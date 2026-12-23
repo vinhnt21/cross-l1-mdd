@@ -1,0 +1,1 @@
+{"condition": "repeat", "seed": 14, "best": 0.15498737373737373, "n_train": 555, "hours": 0.5435608854166667, "n_dev": 184, "epochs": 15, "lr": 3e-05, "torch": "2.16.0"}

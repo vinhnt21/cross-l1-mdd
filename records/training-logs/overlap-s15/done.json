@@ -1,0 +1,1 @@
+{"condition": "overlap", "seed": 15, "best": 0.15830176767676768, "n_train": 555, "hours": 0.5440255555555555, "n_dev": 184, "epochs": 15, "lr": 3e-05, "torch": "2.16.0"}

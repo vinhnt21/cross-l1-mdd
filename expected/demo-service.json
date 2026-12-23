@@ -1,0 +1,22 @@
+{
+ "machine": "Apple M1 Pro",
+ "torch": "2.16.0",
+ "mps": {
+  "n": 100,
+  "median_s": 0.30175612500170246,
+  "p95_s": 0.5100240420142654,
+  "audio_median_s": 3.5979687499999997,
+  "real_time_factor": 0.08562818400143891,
+  "identical_phones_and_decoding": 100,
+  "max_gop_difference": 0.0
+ },
+ "cpu": {
+  "n": 100,
+  "median_s": 0.44143010399420746,
+  "p95_s": 0.6849036249914207,
+  "audio_median_s": 3.5979687499999997,
+  "real_time_factor": 0.12567740625092158,
+  "identical_phones_and_decoding": 100,
+  "max_gop_difference": 0.001000000000000334
+ }
+}

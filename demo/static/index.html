@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bàn duyệt phát âm</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header>
+  <h1 data-t="title"></h1>
+  <nav aria-label="Menu">
+    <button data-view="review" data-t="nav_review"></button>
+    <button data-view="add" data-t="nav_add"></button>
+    <button data-view="class" data-t="nav_class"></button>
+  </nav>
+  <button id="lang" class="quiet"></button>
+</header>
+<p id="note" role="status" aria-live="polite" hidden></p>
+<main>
+  <section id="review" class="split" hidden>
+    <div id="queue"></div>
+    <div id="sheet"></div>
+  </section>
+  <section id="add" hidden>
+    <h2 data-t="add_h"></h2>
+    <p class="hint" data-t="add_hint"></p>
+    <label for="text" data-t="text"></label>
+    <textarea id="text" rows="2" maxlength="400"></textarea>
+    <div id="samples"></div>
+    <label for="learner" data-t="learner"></label>
+    <input id="learner" maxlength="80" autocomplete="off">
+    <p class="hint" data-t="learner_hint"></p>
+    <div class="row">
+      <button id="rec" class="primary" data-t="rec"></button>
+      <label class="button" for="files" data-t="files"></label>
+      <input id="files" type="file" multiple accept="audio/*,video/webm,.webm,.wav,.mp3,.m4a,.ogg">
+    </div>
+    <ul id="jobs" aria-live="polite"></ul>
+  </section>
+  <section id="class" hidden></section>
+</main>
+</body>
+</html>
