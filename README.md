@@ -29,11 +29,8 @@ Four held-out Vietnamese speakers of L2-ARCTIC, 600 utterances, 20,136 phones. F
 
 ## Install
 
-Python 3.12 and `ffmpeg` are needed.
+Python 3.12 and `ffmpeg` are needed. Download this repository and run the commands from its root folder.
 
-```bash
-git clone https://github.com/vinhnt21/cross-l1-mdd.git && cd cross-l1-mdd
-```
 ```bash
 python3 -m venv .venv
 ```
@@ -102,4 +99,4 @@ The code is under the MIT licence. Files derived from L2-ARCTIC (`records/`, `ex
 
 ## Authors
 
-Vinh Nguyen Thanh, Tu Nguyen Thanh, Duong Nguyen Thuy, Thang Nguyen Xuan.
+Anonymous authors. Names are withheld for double-blind review.
